@@ -12,10 +12,11 @@ the "Introduction to Algorithms" (a.k.a CLRS) book:
 TODO:
 1. Custom types
 2. Lambdas
-3. Side effects (stdin/out)
-4. Standard library modules for List and Map
-5. Allow recursion (and mutual recursion) in functions and types
-6. Anything else needed for our exercise
+3. case with pattern matching (Elm like)
+4. Side effects (stdin/out)
+5. Standard library modules for List and Map
+6. Allow recursion (and mutual recursion) in functions and types
+7. Anything else needed for our exercise
 
 
 ## Where we're going after Milestone 1:
@@ -24,3 +25,4 @@ TODO:
 - Build CRUD API endpoints
 - Modern observability and debugging tools
 - Feature flags and live deployments
+- IDE integrations
